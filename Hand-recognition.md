@@ -60,6 +60,16 @@ Further it Takes an image (gray-levels) and a kernel and a position, applies the
 
 A Convolutional Neural Network is a Deep Learning algorithm which can take in an input image, assign importance  to various aspects/objects in the image and be able to differentiate one from the other. The pre-processing required in a ConvNet is much lower as compared to other classification algorithms. While in primitive methods filters are hand-engineered, with enough training, ConvNets have the ability to learn these characteristics.
 
+We are using a pre-trained model for our CNN to detect images. This is the main core of our project. 
+When we execute the module all the trained images are being analyzed with the mathematical function and the libraries to further make our module ready to analyze the digit drawn.
+We have used couple of parameters for training purpose
+nChannels shows Number of input channels
+val outputNum tells number of possible outcomes
+val batchSize for Test batch size
+val nEpochs for Number of training epochs
+val iterations for Number of training iterations
+This trained set of data helps our module to achieve the accuracy at the end.
+
 
 
 ***
@@ -71,6 +81,8 @@ A Convolutional Neural Network is a Deep Learning algorithm which can take in an
 
 By observing a significant change in the gray level, users can detect the edges of an image. Using this texture, you can tell where one region ends and another begins in the image. In addition to reducing data, it preserves the structural properties of the image
 
+How edge detection is contributing to our projects? Initially for any data or image or live image!!! It goes through vertical edge detection and following horizontal and sobel edge detection. Edge detection is done on pixel of images which is a dense matrix, to pass or apply convolution, we convert dense matrix to array of sparse matrix.
+
 
 
 
@@ -81,7 +93,7 @@ By observing a significant change in the gray level, users can detect the edges 
 
 ![1_y68ztClLF6ae7P53ayyFzQ](https://user-images.githubusercontent.com/25583131/188007651-109b94e0-1c4a-4eeb-b4e3-d13c9a5e27df.png)
 
-There are seven layers in the LeNet CNN architecture. 3 convolutional layers, 2 subsampling layers, and 2 fully connected layers make up the layer composition. In LeNet, convolutional layers and subsampling layers are both significant layer constructs
+There are seven layers in the LeNet CNN architecture. 3 convolutional layers, 2 sub-sampling layers, and 2 fully connected layers make up the layer composition. In LeNet, convolutional layers and subsampling layers are both significant layer constructs
 
 
 
@@ -94,7 +106,8 @@ There are seven layers in the LeNet CNN architecture. 3 convolutional layers, 2 
 
 A wide range of mediums are using this ability of machines to solve such complex problems in order to accomplish specific tasks. Here are some examples, Image processing, Weather forecasting, Music Composition and many more. ANNs are performing operations today that were unimaginable a few years ago. This illustrates how unpredictable ANNs can be in the future, but one thing is sure, the future applications for ANNs will be spectacular and will simplify much more complex processes in a way that will have an immense impact on time and performance.
 
-
+Model we will be using MultilayerPerceptronClassificationModel
+Using IDX reader we will load the data asking spark session to create the dataframe having iteration of 100. We will use multi classification evaluator to evalute on test data, Finally using Predict function to predict the data or handwritten digit
 
 
 ***
