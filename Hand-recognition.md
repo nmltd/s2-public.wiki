@@ -1,6 +1,3 @@
-# Hand recognition Wiki 
-
-This is a Hand recognition project.
 
 The structure of the repository is as shown below:
 
@@ -13,8 +10,8 @@ The structure of the repository is as shown below:
 | [LenetMnist](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/cnn/LenetMnistExample.kt)                      | Simple CNN on Mnist data            |
 | [Neural network](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/nn/NeuralNetwork.kt)      | Training all the incoming data |
 | [Run](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/Run.kt)      | Project entry point|
-
-
+| [POM](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/pom.xml)      | Project configuration details|
+| [Libraries](https://github.com/nmltd/s2-public/tree/main/Math%20Programming%20for%20Kids/handwritten_recog/lib)  | Dependent libraries|
 
 ***
 # GIF file below
