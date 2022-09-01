@@ -29,7 +29,6 @@ The structure of the repository is as shown below:
 
 ***
 
-![image (1)](https://user-images.githubusercontent.com/25583131/188002821-11a8d6a9-82ec-439d-83f8-5ff2231c1138.png)
-
+![image (2)](https://user-images.githubusercontent.com/25583131/188002934-a5c4e0ab-6a9b-4746-8d1a-c15fbb3d27fc.png)
 Accuracy is a metric that generally describes how the model performs across all classes. It is useful when all classes are of equal importance. It is calculated as the ratio between the number of correct predictions to the total number of predictions. 
 This section handles the overall accuracy of the Handwritten recognizer project by making use of libraries like MnistDataSetIterator for digit classifications. ScoreCalculator for ScoreCalculator interface is used to calculate a score for a neural network. MultiLayerNetwork is a neural network with multiple layers in a stack, and usually an output layer. The LoggerFactory is a utility class producing Loggers for various logging APIs, most notably for log4j, logback and JDK 1.4 logging.
