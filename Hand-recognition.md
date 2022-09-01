@@ -115,6 +115,11 @@ Using IDX reader we will load the data asking spark session to create the datafr
 ![image (8)](https://user-images.githubusercontent.com/25583131/188008798-7c7e0232-93d4-4d11-909c-5ab8e5fea312.png)
 ## Run
 
-Run 
 
 ### IT WILL DO MAGIC!!
+
+
+***
+REFERENCES
+
+|[1](https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53)|[2](https://www.geeksforgeeks.org/image-edge-detection-operators-in-digital-image-processing/) |[3](http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf) | [4](https://stackoverflow.com/questions/17279049/reading-a-idx-file-type-in-java) | [5](https://www.slf4j.org/) | [6](https://en.wikipedia.org/wiki/LeNet)
