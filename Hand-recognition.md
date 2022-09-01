@@ -22,7 +22,9 @@ The structure of the repository is as shown below:
 
 
 ***
-### The following project demonstrates **HAND RECOGNITION** using Kotlin as primary language. Project is developed and managed at IntellJ platform. References for the projects are detailed at end of this wiki.
+
+### _The following project demonstrates **HAND RECOGNITION** using Kotlin as primary language. Project is developed and managed at IntellJ platform. References for the projects are detailed at end of this wiki._
+
 
 
 
