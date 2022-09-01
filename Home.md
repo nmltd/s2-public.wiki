@@ -1,4 +1,4 @@
-# [Hand recognition] Wiki 
+# Hand recognition Wiki 
 
 This is a Hand recognition project.
 
