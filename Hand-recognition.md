@@ -20,6 +20,9 @@ The structure of the repository is as shown below:
 # GIF file below
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/25583131/188000245-22814ba3-a929-4656-9f72-e8f789ae7336.gif)
 
-**
+
 ***
-**
+### The following project demonstrates **HAND RECOGNITION** using Kotlin as primary language. Project is developed and managed at IntellJ platform. References for the projects are detailed at end of this wiki.
+
+
+
