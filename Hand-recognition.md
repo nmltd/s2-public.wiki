@@ -12,5 +12,8 @@ The structure of the repository is as shown below:
 | [Edge detection](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/cnn/EdgeDetection.kt)                     | Documents related to software architecture                   |
 | [LenetMnist](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/cnn/LenetMnistExample.kt)                      | Documents related to engineering design documents            |
 | [Neural network](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/nn/NeuralNetwork.kt)      | Documents related to code review process, definition of ready/done |
-| [Run](https://github.com/nmltd/s2-public/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/Run.kt)             | Documents release to each Sprint delivery metrics            |
 
+
+| [Run](https://github.com/nmltd/s2-publi
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/25583131/188000245-22814ba3-a929-4656-9f72-e8f789ae7336.gif)
+c/blob/main/Math%20Programming%20for%20Kids/handwritten_recog/src/main/java/nm/handwritten/Run.kt)             | Documents release to each Sprint delivery metrics            |
