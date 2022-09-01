@@ -54,5 +54,52 @@ Input(2d array of image) , width, height, kernel(2d array for kernel), kernel Wi
 Further it Takes an image (gray-levels) and a kernel and a position, applies the convolution at that position and returns the new pixel value. Similarly we process for different convolution functions like convolutionsinglePixel, convolution2D, convolution2DPadded, convolutionDouble,  ConvolutionDoublePadded. After completing it we convert the double to valid pixels. Finally putting all the pieces together we make a function convolution_image
 
 ***
+![image (4)](https://user-images.githubusercontent.com/25583131/188006317-8f937f5b-f23d-4dbc-bf72-fdff4eaf42df.png)
+## CNN
+<br>
+
+A Convolutional Neural Network is a Deep Learning algorithm which can take in an input image, assign importance  to various aspects/objects in the image and be able to differentiate one from the other. The pre-processing required in a ConvNet is much lower as compared to other classification algorithms. While in primitive methods filters are hand-engineered, with enough training, ConvNets have the ability to learn these characteristics.
 
 
+
+***
+
+
+![image (5)](https://user-images.githubusercontent.com/25583131/188006512-ea58de7b-cead-4d6a-b24b-fb4e9996dd1e.png)
+## Edge detection
+<br>
+
+By observing a significant change in the gray level, users can detect the edges of an image. Using this texture, you can tell where one region ends and another begins in the image. In addition to reducing data, it preserves the structural properties of the image
+
+
+
+
+***
+
+![image (6)](https://user-images.githubusercontent.com/25583131/188007517-14ba63f1-5b59-4394-8051-da46a55b871e.png)
+## LenetMnist
+
+![1_y68ztClLF6ae7P53ayyFzQ](https://user-images.githubusercontent.com/25583131/188007651-109b94e0-1c4a-4eeb-b4e3-d13c9a5e27df.png)
+
+There are seven layers in the LeNet CNN architecture. 3 convolutional layers, 2 subsampling layers, and 2 fully connected layers make up the layer composition. In LeNet, convolutional layers and subsampling layers are both significant layer constructs
+
+
+
+
+***
+
+![image (7)](https://user-images.githubusercontent.com/25583131/188008379-f875c132-d9af-4663-9e83-6eae6ef7da28.png)
+## Neural network
+<br>
+
+A wide range of mediums are using this ability of machines to solve such complex problems in order to accomplish specific tasks. Here are some examples, Image processing, Weather forecasting, Music Composition and many more. ANNs are performing operations today that were unimaginable a few years ago. This illustrates how unpredictable ANNs can be in the future, but one thing is sure, the future applications for ANNs will be spectacular and will simplify much more complex processes in a way that will have an immense impact on time and performance.
+
+
+
+
+***
+
+![image (8)](https://user-images.githubusercontent.com/25583131/188008798-7c7e0232-93d4-4d11-909c-5ab8e5fea312.png)
+## Run
+
+Run 
