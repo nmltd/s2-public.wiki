@@ -116,3 +116,5 @@ Using IDX reader we will load the data asking spark session to create the datafr
 ## Run
 
 Run 
+
+### IT WILL DO MAGIC!!
