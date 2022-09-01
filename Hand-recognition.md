@@ -42,5 +42,17 @@ This section handles the overall accuracy of the Handwritten recognizer project 
 ***
 ![image (3)](https://user-images.githubusercontent.com/25583131/188003843-11e57bbc-6660-4988-96e3-8cff8a640d48.png)
 ## Convolution
+<br>
+
+A convolution converts all the pixels in its receptive field into a single value and that is exactly what we need.
+
+Here we are dealing with convolutional for applying the convolution operator.
+The libraries that are involved are Java Abstract Window Toolkit for color and a thread of execution in a program which Applies the convolution2D algorithm to the input array as many iterations.
+We have taken two types of convolutions for the iteration of the images with the use of parameters like
+Input(2d array of image) , width, height, kernel(2d array for kernel), kernel Width, kernelHeight, iterations for convolution.
+
+Further it Takes an image (gray-levels) and a kernel and a position, applies the convolution at that position and returns the new pixel value. Similarly we process for different convolution functions like convolutionsinglePixel, convolution2D, convolution2DPadded, convolutionDouble,  ConvolutionDoublePadded. After completing it we convert the double to valid pixels. Finally putting all the pieces together we make a function convolution_image
+
+***
 
 
