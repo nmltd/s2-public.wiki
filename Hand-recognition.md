@@ -120,5 +120,14 @@ Using IDX reader we will load the data asking spark session to create the datafr
 
 
 ***
+
+# SETUP
+Software required: IntelJ
+Steps to follow: 
+* 1) Clone this repository
+* 2) Open Intellj and file >> open project >> select the cloned project
+* 3) POM file have all the dependencies that are required to run the project, once project is opened it will show a pop up to install dependencies from POM file and build the project
+* 4) Once dependencies are install, Run the Run.kt which is entry to the program.
+
 REFERENCES
 | [1](https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53) | [2](https://www.geeksforgeeks.org/image-edge-detection-operators-in-digital-image-processing/) | [3](http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf) | [4](https://stackoverflow.com/questions/17279049/reading-a-idx-file-type-in-java) | [5](https://www.slf4j.org/) | [6](https://en.wikipedia.org/wiki/LeNet) |
